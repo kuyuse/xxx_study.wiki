@@ -1,7 +1,6 @@
-* Ansible
 
 <details>
-<summary>[クリックで開く]</summary>
+<summary>[Ansible]</summary>
 
 * Ansible_spec
   * [[Ansible_spec]]
